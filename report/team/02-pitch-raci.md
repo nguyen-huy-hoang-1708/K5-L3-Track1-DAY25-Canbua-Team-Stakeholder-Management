@@ -2,7 +2,7 @@
 
 ## Stakeholder chính
 
-- Người / vai trò: **Chủ nhà xe thử** (1 trong 3 nhà xe), người quyết định cho dùng Zalo OA, lịch chạy và có trả phí sau tháng thử hay không.
+- Người / vai trò: **Chủ nhà xe thử** (1 trong 3 nhà xe), người quyết định cho kết nối Zalo OA, cung cấp lịch chạy và có trả phí sau tháng thử hay không.
 - Mối lo chính: AI nhận một chuyến không có hoặc nói khách "đã có vé" khi chưa ai giữ chỗ. Khách ra bến không có xe giữa mùa vé Tết thì nhà xe mất khách, bị đánh giá xấu trên Zalo, và chủ nhà xe phải đền vé.
 
 ## Pitch của nhóm · tối đa nửa trang
@@ -18,20 +18,21 @@
 
 ## RACI · 5–6 dòng
 
-R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn · I: thông báo. Mỗi dòng đúng một A, ít nhất một R; AI không là A. Với việc của dự án, R và A thuộc team; stakeholder chỉ là A ở quyết định thuộc quyền của họ và cần được xác nhận.
+R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn trước · I: thông báo sau. Mỗi dòng đúng một A là người, ít nhất một R; AI không là A. Với việc nội bộ dự án, R và A thuộc team; stakeholder chỉ là A ở quyết định thuộc quyền của họ và cần được xác nhận.
 
-Team: **Hoàng** (Nguyễn Huy Hoàng, trưởng nhóm sản phẩm) · **Đức** (Trương Anh Đức, kỹ sư AI).
+Team (3 người): **Hoàng** (Nguyễn Huy Hoàng, trưởng nhóm sản phẩm) · **Đức** (Trương Anh Đức, kỹ sư AI) · **Trung** (Nguyễn Hoàng Trung, kỹ sư dữ liệu & đánh giá).
 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| Mở rộng bộ đề từ 27 lên 200 ca, lấy từ tin thật đã che số điện thoại | Đức | Hoàng | Trưởng ca (chấm và định nghĩa lỗi nghiêm trọng) | Chủ nhà xe |
-| Chạy Mức 0, ghi nhật ký 100% lượt AI và viết báo cáo ngày 30 | Đức | Hoàng | Nhân viên trực | Chủ nhà xe, chủ dịch vụ |
-| Duyệt câu báo AI và ký phân loại rủi ro *(quyền của người phụ trách tuân thủ)* | Hoàng | Người phụ trách tuân thủ | Đức | Chủ nhà xe |
-| Ký cổng lên Mức 1 (sửa < 15% trên ≥ 500 tin, 0 lỗi nghiêm trọng trên ≥ 1.000 tin) | Đức | Hoàng | Trưởng ca | Chủ nhà xe |
-| **Tạm dừng hệ thống** khi có lỗi nghiêm trọng tới khách hoặc sự cố dữ liệu | Đức | Hoàng | Trưởng ca | Chủ nhà xe, chủ dịch vụ |
-| **Xin quyết định dùng chính thức** (trả 1.500 đ/hội thoại sau ngày 60) *(quyền của chủ nhà xe)* | Hoàng | Chủ nhà xe | Trưởng ca, người phụ trách tuân thủ | Đức, chủ dịch vụ |
+| Mở rộng bộ đề từ 27 lên 200 ca từ tin thật đã che số điện thoại và tổ chức chấm chéo | Trung | Hoàng | Trưởng ca (chấm và định nghĩa lỗi nghiêm trọng), Đức (góp ý nhóm lỗi prompt cần phủ) | Chủ nhà xe |
+| Chạy thử Mức 0, ghi nhật ký 100% lượt AI và viết báo cáo ngày 30 | Đức (vận hành AI, Zalo OA), Trung (nhật ký, tổng hợp chỉ số) | Hoàng | Nhân viên trực (góp ý nháp phải sửa hằng tuần) | Chủ nhà xe, chủ dịch vụ |
+| Duyệt câu báo AI ở tin đầu và ký phân loại rủi ro *(quyền của người phụ trách tuân thủ)* | Hoàng (soạn hồ sơ), Trung (sơ đồ luồng dữ liệu che PII) | Người phụ trách tuân thủ | Đức (xác nhận giới hạn kỹ thuật của AI) | Chủ nhà xe |
+| Xét cổng lên Mức 1 (sửa < 15% trên ≥ 500 tin thật, 0 lỗi nghiêm trọng trên ≥ 1.000 tin) | Trung (đo và kiểm chứng số liệu), Đức (khắc phục lỗi kỹ thuật) | Hoàng | Trưởng ca (xác nhận chất lượng vận hành) | Chủ nhà xe, chủ dịch vụ |
+| **Tạm dừng hệ thống** khi có lỗi nghiêm trọng tới khách hoặc sự cố dữ liệu | Đức (tắt AI trên hệ thống), Trung (khoanh vùng và truy nhật ký lỗi) | Hoàng | Trưởng ca (báo ca lỗi, giữ nút tắt tự gửi tại ca trực) | Chủ nhà xe, chủ dịch vụ |
+| **Xin quyết định dùng chính thức** (trả 1.500 đ/hội thoại sau ngày 60) *(quyền của chủ nhà xe)* | Hoàng (trình đề xuất), Trung (xuất báo cáo số liệu 60 ngày) | Chủ nhà xe | Trưởng ca, người phụ trách tuân thủ | Đức, chủ dịch vụ |
 
-- Dòng tạm dừng: trưởng ca vẫn có nút tắt tự gửi tại nhà xe để cắt ngay. Đức tắt AI trên hệ thống, Hoàng chịu trách nhiệm quyết định bật lại.
-- Hai dòng có stakeholder là A sẽ được nhóm xác nhận với người đó ở buổi gặp trước 21/12/2026.
+- Dòng tạm dừng: trưởng ca vẫn giữ nút tắt tự gửi tại nhà xe để cắt ngay ở ca trực; Đức tắt AI trên hệ thống, Trung truy nhật ký khoanh vùng nguyên nhân, Hoàng chịu trách nhiệm quyết định bật lại.
+- Vai trò ở cột **C** được hỏi ý kiến trước khi làm hoặc chốt quyết định; vai trò ở cột **I** được thông báo sau khi có kết quả.
+- Hai dòng có stakeholder là A (người phụ trách tuân thủ và chủ nhà xe) sẽ được nhóm xác nhận phân công với họ ở buổi gặp trước 21/12/2026.
 
 Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
