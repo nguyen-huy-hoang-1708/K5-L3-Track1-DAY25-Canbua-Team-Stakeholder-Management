@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Canbua |
+| Dự án và việc AI hỗ trợ | Trợ lý đặt vé AI qua Zalo cho nhà xe: AI trích 8 trường từ tin khách, đối chiếu lịch chạy và soạn nháp câu trả lời để nhân viên trực duyệt rồi gửi (không tự giữ chỗ) |
+| Người dùng trực tiếp và người có quyền quyết định | Dùng: nhân viên trực Zalo và trưởng ca của nhà xe. Quyết định: chủ nhà xe (cho dùng, trả 1.500 đ/hội thoại), chủ dịch vụ (ngân sách 60 triệu), người phụ trách tuân thủ (ký phân loại rủi ro) |
+| Giai đoạn hiện tại | Thử nghiệm: chuẩn bị chạy Mức 0 với 3 nhà xe từ 28/12/2026; v2 đạt 21/24 ca (88%) trên bộ đề tự tạo ở Day 21, chưa đo trên tin thật |
+| Vấn đề cần xử lý tiếp | Được chủ nhà xe đồng ý chạy thử và chỉ định trưởng ca làm người duyệt; bộ đề mới 27/200 ca; team 2 người, việc kỹ thuật dồn vào một kỹ sư |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

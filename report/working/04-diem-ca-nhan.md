@@ -4,4 +4,5 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Nguyễn Huy Hoàng | 3 | 4 | 4 | 3 | Kế hoạch Day 23 đã có ngày giao; 88% mới đo trên 24 ca tự tạo |
+| Trương Anh Đức | 4 | 2 | 3 | 2 | Zalo OA chưa kết nối, bộ đề mới 27/200 ca; mỗi lần sửa prompt phải chạy lại và đọc kết quả bằng tay |
