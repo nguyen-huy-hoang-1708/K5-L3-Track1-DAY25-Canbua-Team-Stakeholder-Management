@@ -10,7 +10,7 @@
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
 | 1 | Nguyễn Huy Hoàng | 2A202603366 | Trưởng nhóm · trưởng nhóm sản phẩm | Bài 1 (ma trận, chiến lược), Bài 2 (pitch chính, RACI), soát toàn bài và nộp |
-| 2 | Trương Anh Đức | [điền] | Kỹ sư AI | Bài 3 (sơ đồ team, thứ tự tuyển), Bài 4 (Team Health, kế hoạch 30 ngày), rà RACI |
+| 2 | Trương Anh Đức | 2A202604096 | Kỹ sư AI | Bài 3 (sơ đồ team, thứ tự tuyển), Bài 4 (Team Health, kế hoạch 30 ngày), rà RACI |
 
 ## Sử dụng AI
 
@@ -28,7 +28,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 - Bằng chứng đóng góp: `report/team/01-stakeholder.md`, `report/team/02-pitch-raci.md`, `report/working/02-pitch-ca-nhan.md`
 - Điều đã học hoặc cách áp dụng vào dự án: trưởng ca, dù chức vụ thấp, mới là người quản lý chặt vì nắm nút tắt và việc duyệt hằng ngày; sẽ gặp trưởng ca trước khi chạy thử
 
-### TruongAnhDuc-[MSSV]
+### TruongAnhDuc-2A202604096
 
 - Công việc đã làm và phần bài phụ trách: Bài 3, Bài 4, pitch cá nhân cho người phụ trách tuân thủ; rà RACI
 - Bằng chứng đóng góp: `report/team/03-ai-team.md`, `report/team/04-team-health-growth.md`, `report/working/04-diem-ca-nhan.md`
